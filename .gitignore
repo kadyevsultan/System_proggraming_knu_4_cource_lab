@@ -1,0 +1,6 @@
+# create, remove и прочие собранные бинарники
+*.o
+*.out
+lab*/create
+lab*/remove
+.DS_Store
